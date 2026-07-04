@@ -69,7 +69,11 @@ git clone https://github.com/JenR8ed/jenr8ed-live-ui.git
 cd jenr8ed-live-ui
 
 # Run locally with Cloudflare Pages dev server (edge functions supported)
-npx wrangler pages dev public/
+# Note: Since environment variables (like GEMINI_API_KEY) are required, run via Doppler:
+doppler run -- npx wrangler pages dev public/
+
+# Or define them locally in a git-ignored `.dev.vars` file and run:
+# npx wrangler pages dev public/
 ```
 
 ---
